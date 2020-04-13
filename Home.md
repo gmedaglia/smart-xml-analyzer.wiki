@@ -4,7 +4,7 @@ Imagine that you are writing a simple web crawler that locates a user-selected e
 It would be best to view the attached HTML page, imagining that you need to find the `Everything OK` button on every page.
 
 ## Requirements
-Write a program that analyzes HTML and finds a specific element, even after changes, using a set of extracted attributes. We’ve prepared a sample HTML page (“original” below) and 4 simple difference cases: first, second, third, fourth (“diff-case” below) for you ( download as a single pack ). Please open the pages in browser to see what we mean by minor website changes. The target element that needs to be found by your program is the green `Everything OK` button. Any user can easily find this button visually, even when the site changes. Original contains a button with attribute `id="make-everything-ok-button"`. This id is the only exact criteria, to find the target element in the input file. See example below.
+Write a program that analyzes HTML and finds a specific element, even after changes, using a set of extracted attributes. We’ve prepared a [sample HTML page](https://agileengine.bitbucket.io/beKIvpUlPMtzhfAy/samples/sample-0-origin.html) and 4 simple difference cases: [first](https://agileengine.bitbucket.io/beKIvpUlPMtzhfAy/samples/sample-1-evil-gemini.html), [second](https://agileengine.bitbucket.io/beKIvpUlPMtzhfAy/samples/sample-2-container-and-clone.html), [third](https://agileengine.bitbucket.io/beKIvpUlPMtzhfAy/samples/sample-3-the-escape.html), [fourth](https://agileengine.bitbucket.io/beKIvpUlPMtzhfAy/samples/sample-4-the-mash.html) for you [(download as a single pack)](https://agileengine.bitbucket.io/beKIvpUlPMtzhfAy/samples/pack/startbootstrap-sb-admin-2-examples.zip). Please open the pages in browser to see what we mean by minor website changes. The target element that needs to be found by your program is the green `Everything OK` button. Any user can easily find this button visually, even when the site changes. Original contains a button with attribute `id="make-everything-ok-button"`. This id is the only exact criteria, to find the target element in the input file. See example below.
 
 The program must consume the original page to collect all the required information about the target element. Then the program should be able to find this element in diff-case HTML document that differs a bit from the original page. Original and diff-case HTML documents should be provided to the program in each run - no persistence is required.
 
@@ -49,7 +49,7 @@ For example:
 * It is permitted to use CSS selectors, or XPath or any other standard for navigation in XML/HTML.
 * It is permitted to use libraries to search elements by a standard locator.
 We've prepared some code snippets, to save your time for XML reader configuration. Please follow by links:
-C# snippets repository
-Java snippets repository
-Node.js snippets repository
-Scala snippets repository
+  - [C# snippets repository](https://bitbucket.org/agileengine/ae-backend-xml-csharp-snippets/src)
+  - [Java snippets repository](https://bitbucket.org/agileengine/ae-backend-xml-java-snippets/src)
+  - [Node.js snippets repository](https://bitbucket.org/agileengine/ae-backend-xml-nodejs-snippets/src)
+  - [Scala snippets repository](https://bitbucket.org/agileengine/ae-backend-xml-scala-snippets/src)
